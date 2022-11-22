@@ -1,7 +1,7 @@
 Welcome to the -RinSong- wiki!
 
- MMORPG
-** 剑侠情缘网络版三
+# MMORPG
+## [剑侠情缘网络版三](https://github.com/RinSong/-RinSong-.github.io/wiki/剑侠情缘网络版三)
 ** 最终幻想14
 
 # 乙女手游/女性向手游
