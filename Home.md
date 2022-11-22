@@ -13,4 +13,7 @@ Welcome to the -RinSong- wiki!
 ** 猫之宿约者\
 ** 花亦山心之月
 
+# 平台跳跃游戏
+
+
 
