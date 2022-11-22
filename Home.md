@@ -2,7 +2,7 @@ Welcome to the -RinSong- wiki!
 
 * MMORPG
 ** 剑侠情缘网络版三\
-** 最终幻想14\
+** 最终幻想14
 
 * 乙女手游/女性向手游
 ** 光与夜之恋\
